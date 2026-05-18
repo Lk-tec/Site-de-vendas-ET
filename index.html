@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css"> 
+    <script src="script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Produtos avaliação HTML - Área 51 store</title>
+</head>
+<body style="background-color: rgb(211, 235, 211);">
+    <div class= "bg-success text-white d-flex align-items-center justify-content-center" style="height: 100px;" >
+        <img src="logo do et pinguço.png" style="max-width: 90px;">
+    <p class= "m-0" style="font-family:'Courier New'; font-size: 32px;">Área 51 store</p> </div>
+    
+    <table class= "table table-success table-striped">
+    <thead>
+        <tr>
+            <th><p class=info-tabela>Produto</p></th>
+            <th><p class=info-tabela>Preço (e Ação)</p></th>
+            <th><p class=info-tabela>Estoque 51</p></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><p class=info-produto>Camiseta de ET</p></td>
+            <td>
+                <span class="moeda">MET$</span>
+                <span class=info-produto>49,90</span>
+                <button class="btn btn-sm btn-success ms-2" data-bs-toggle="modal" data-bs-target="#contactModal" data-product="Camiseta de ET">Encomendar</button>
+            </td>
+            <td><p class=info-produto>10</p></td>
+        </tr>
+        <tr>
+            <td colspan="3" class="text-start">
+            <img src="etzão de dedo duro.png" style="max-width: 400px;">
+            <span style="font-family: 'Courier New'; font-size: 45px;">Esse ETZÃO vai te deixar de dedo pra cima!</span>
+            </td>
+        </tr>
+        <tr>
+             <td><p class=info-produto>Boné de ET</p></td>
+            <td>
+                <span class="moeda">MET$</span>
+                <span class=info-produto>1,99</span>
+                 <button class="btn btn-sm btn-success ms-2" data-bs-toggle="modal" data-bs-target="#contactModal" data-product="Boné de ET">Encomendar</button>
+            </td>
+            <td><p class=info-produto>2</p></td>
+        </tr>
+        <tr>
+        <td colspan="3" class="text-start">
+            <img src="Cabaço do ET.png" style="max-width: 300px;">
+            <span style="font-family: 'Courier New'; font-size: 45px;">Esse bonézão vai te deixar pontudo nas novidades do Instraterrestre!</span>
+            </td>
+        </tr>
+        <tr>
+             <td><p class=info-produto>Chinelo de ET</p></td>
+            <td>
+                <span class="moeda">MET$</span>
+                <span class=info-produto>8,67</span>
+                 <button class="btn btn-sm btn-success ms-2" data-bs-toggle="modal" data-bs-target="#contactModal" data-product="Chinelo de ET">Encomendar</button>
+            </td>
+            <td><p class=info-produto>5,5 (ta faltano um par)</p></td>
+        </tr>
+                <tr>
+        <td colspan="3">
+    <div class="d-flex align-items-center gap-4">
+        <div>
+        <img src="chinelo bluboide de frente.png" style="max-width: 300px;">
+        <img src="chinelo bluboide de costas.png" style="max-width: 300px;">
+        </div>
+    
+        <div style="font-family: 'Courier New'; font-size: 45px;">
+        Esse chinelo vai com certeza deixar seus lindos <br> 
+        pézinhos de três dedos limpinhos!
+        </div>
+    </div>
+    </td>
+        </tr>
+    </tbody>
+    </table>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content table-success">
+          <div class="modal-header bg-success text-white">
+            <h1 class="modal-title fs-5" id="contactModalLabel" style="font-family:'Courier New';">Fale com o Comando da Área 51</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="https://api.staticforms.xyz/submit" method="POST">
+              <input type="hidden" name="accessKey" value="sua_chave_aqui_para_teste">
+              
+              <input type="hidden" name="subject" value="Nova Encomenda da Área 51 store">
+              
+              <div class="mb-3">
+                <label for="name" class="form-label">Codinome Humano/Alienígena</label>
+                <input type="text" name="name" class="form-control" id="name" placeholder="Seu Codinome" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Sinal de Contato (e-mail)</label>
+                <input type="email" name="email" class="form-control" id="email" placeholder="humano@exemplo.com" required>
+              </div>
+              
+              <div class="mb-3">
+                <label for="modalProductName" class="form-label">Produto de interesse (Pré-preenchido)</label>
+                <input type="text" name="product_name" class="form-control bg-light" id="modalProductName" readonly placeholder="Produto de interesse">
+              </div>
+              
+              <div class="mb-3">
+                <label for="message" class="form-label">Sua Mensagem para o Comando</label>
+                <textarea name="message" class="form-control" id="message" rows="4" placeholder="Sua Mensagem" required></textarea>
+              </div>
+              
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Abduzir Contato</button>
+                <button type="submit" class="btn btn-success">Enviar Sinal</button>
+              </div>
+            </form>
+             </div>
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>
